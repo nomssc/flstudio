@@ -6,45 +6,54 @@
 </h3>
 
 <p align="center">
-	<a href="https://github.com/nomssc/flstudio/stargazers"><img src="https://img.shields.io/github/stars/catppuccin/template?colorA=363a4f&colorB=b7bdf8&style=for-the-badge"></a>
-	<a href="https://github.com/nomssc/flstudio/issues"><img src="https://img.shields.io/github/issues/catppuccin/template?colorA=363a4f&colorB=f5a97f&style=for-the-badge"></a>
-	<a href="https://github.com/nomssc/flstudio/contributors"><img src="https://img.shields.io/github/contributors/catppuccin/template?colorA=363a4f&colorB=a6da95&style=for-the-badge"></a>
+	<a href="https://github.com/nomssc/flstudio/stargazers"><img src="https://img.shields.io/github/stars/nomssc/flstudio?colorA=363a4f&colorB=b7bdf8&style=for-the-badge"></a>
+	<a href="https://github.com/nomssc/flstudio/issues"><img src="https://img.shields.io/github/issues/nomssc/flstudio?colorA=363a4f&colorB=f5a97f&style=for-the-badge"></a>
+	<a href="https://github.com/nomssc/flstudio/contributors"><img src="https://img.shields.io/github/contributors/nomssc/flstudio?colorA=363a4f&colorB=a6da95&style=for-the-badge"></a>
 </p>
+
+&nbsp;
 
 <p align="center">
 	<img src="assets/banners/stack.webp"/>
 </p>
 
-## Previews
+&nbsp;
+
+### Previews
 
 <details>
 <summary>🌻 Latte</summary>
 <img src="assets/previews/latte.webp"/>
 </details>
+
 <details>
 <summary>🪴 Frappé</summary>
 <img src="assets/previews/frappe.webp"/>
 </details>
+
 <details>
 <summary>🌺 Macchiato</summary>
 <img src="assets/previews/macchiato.webp"/>
 </details>
+
 <details>
 <summary>🌿 Mocha</summary>
 <img src="assets/previews/mocha.webp"/>
 </details>
 
-## Usage
+&nbsp;
+
+### Installation
 
 1. Download the `.zip` archive with flavor of your choice from [Releases](https://github.com/nomssc/flstudio/releases).
 2. Unarchive.
-3. Move it to:
-   - Windows: **Documents** > **Image-Line** > **FL Studio** > **Settings** > **Themes**.
-   - MacOS:	**Documents** > **Image-Line** > **FL Studio** > **Settings** > **Themes**.
-4. Open FL Studio and go to **Options** > **Theme Settings**.
+3. Move it to `Documents/Image-Line/FL Studio/Settings/Themes`.
+4. Open FL Studio and go to `Options › Theme Settings`.
 5. Pick the flavor you just added.
 
-## 💝 Thanks to
+&nbsp;
+
+### Author
 
 - [nomssc](https://github.com/nomssc)
 
