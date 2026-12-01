@@ -47,7 +47,7 @@
 
 1. Download the `.zip` archive with flavor of your choice from [Releases](https://github.com/nomssc/flstudio/releases).
 2. Unarchive.
-3. Move it to `Documents/Image-Line/FL Studio/Settings/Themes`.
+3. Move it to `Documents › Image-Line › FL Studio › Settings › Themes`.
 4. Open FL Studio and go to `Options › Theme Settings`.
 5. Pick the flavor you just added.
 
