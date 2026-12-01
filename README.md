@@ -46,6 +46,9 @@
 
 ### Installation
 
+> [!IMPORTANT]<br>
+> Requires FL Studio 21 or later. `.flstheme` support is not available in earlier versions.
+
 1. Download the `.zip` archive with flavor of your choice from [Releases](https://github.com/nomssc/flstudio/releases).
 2. Unarchive.
 3. Move it to `Documents › Image-Line › FL Studio › Settings › Themes`.
