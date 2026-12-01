@@ -15,12 +15,12 @@
 &nbsp;
 
 <p align="center">
-	<img src="assets/banners/row.webp"/>
+	<img src="assets/banners/grid.webp"/>
 </p>
 
 &nbsp;
 
-### Previews
+### Showcase
 
 <details>
 <summary>🌻 Latte</summary>
