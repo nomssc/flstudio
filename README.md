@@ -69,6 +69,9 @@
 
 <p align="center">
 	Copyright &copy; Since 2021 
+</p>
+
+<p align="center">
 	<a href="https://github.com/catppuccin" target="_blank">Catppuccin Org.</a>
 </p>
 
