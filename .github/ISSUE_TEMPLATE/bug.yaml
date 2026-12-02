@@ -1,0 +1,117 @@
+name: "🪲 Bug"
+description: Found something off? Report it!
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Found a bug?
+        Thanks for helping make **Catppuccin for FL Studio** better! Fill in the details below so it can be reproduced and fixed quickly.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you start
+      options:
+        - label: I searched [existing issues](https://github.com/nomssc/flstudio/issues) and this hasn't been reported yet.
+          required: true
+        - label: I'm using the latest version of the flavor from this repository.
+          required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What's wrong?
+      description: A clear and short description of the problem.
+      placeholder: "e.g. The text in the Mixer is hard to read on the selected track."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does it happen?
+      description: Pick the part of the interface that's affected.
+      multiple: true
+      options:
+        - Channel rack.
+        - Mixer.
+        - Playlist.
+        - Piano roll.
+        - Browser.
+        - Toolbar / transport.
+        - Plugin windows.
+        - Text / fonts.
+        - Waveforms.
+        - Other.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce.
+      description: How can we see the problem ourselves?
+      placeholder: |
+        1. Open the Mixer.
+        2. Select Insert 1.
+        3. Look at the track name.
+    validations:
+      required: false
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result.
+      description: What did you expect to see?
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshots.
+      description: Drag and drop an image here. A screenshot helps a lot!
+    validations:
+      required: false
+
+  - type: dropdown
+    id: flavor
+    attributes:
+      label: Flavor.
+      options:
+        - Latte.
+        - Frappé.
+        - Macchiato.
+        - Mocha.
+    validations:
+      required: true
+
+  - type: input
+    id: fl-version
+    attributes:
+      label: Version of FL Studio.
+      description: You can find it under **Help › About**.
+      placeholder: "e.g. FL Studio 2025 (v25.1)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system.
+      options:
+        - Windows.
+        - MacOS.
+        - Other.
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Display scaling, other theme settings you changed, links, or anything else that might help.
+    validations:
+      required: false
