@@ -1,6 +1,6 @@
 name: "🪲 Bug"
 description: Found something off? Report it!
-title: "[Bug]: "
+title: "!bug: "
 labels: ["bug"]
 body:
   - type: markdown
@@ -14,7 +14,7 @@ body:
     attributes:
       label: Before you start
       options:
-        - label: I searched [existing issues](https://github.com/nomssc/flstudio/issues) and this hasn't been reported yet.
+        - label: I searched [existing issues](https://github.com/nomssc/flstudio/issues) and this hasn't been reported yet!
           required: true
         - label: I'm using the latest version of the flavor from this repository.
           required: true
@@ -35,44 +35,48 @@ body:
       description: Pick the part of the interface that's affected.
       multiple: true
       options:
-        - Channel rack.
-        - Mixer.
-        - Playlist.
-        - Piano roll.
-        - Browser.
-        - Toolbar / transport.
-        - Plugin windows.
-        - Text / fonts.
-        - Waveforms.
-        - Other.
+        - Channel Rack
+        - Mixer
+        - Playlist
+        - Piano Roll
+        - Browser
+        - Toolbar / Transport
+        - Plugin Windows
+        - Text / Fonts
+        - Waveforms
+        - Other
     validations:
       required: true
 
   - type: textarea
     id: steps
     attributes:
-      label: Steps to reproduce.
+      label: Steps to reproduce
       description: How can we see the problem ourselves?
       placeholder: |
         1. Open the Mixer.
         2. Select Insert 1.
-        3. Look at the track name.
+        3. ...
     validations:
       required: false
 
   - type: textarea
     id: expected
     attributes:
-      label: Expected result.
+      label: Expected result
       description: What did you expect to see?
+      placeholder: |
+        Describe your expectations!
     validations:
       required: false
 
   - type: textarea
     id: screenshot
     attributes:
-      label: Screenshots.
+      label: Screenshots
       description: Drag and drop an image here. A screenshot helps a lot!
+      placeholder: |
+        Drop here.
     validations:
       required: false
 
@@ -81,37 +85,20 @@ body:
     attributes:
       label: Flavor.
       options:
-        - Latte.
-        - Frappé.
-        - Macchiato.
-        - Mocha.
-    validations:
-      required: true
-
-  - type: input
-    id: fl-version
-    attributes:
-      label: Version of FL Studio.
-      description: You can find it under **Help › About**.
-      placeholder: "e.g. FL Studio 2025 (v25.1)"
+        - Latte
+        - Frappé
+        - Macchiato
+        - Mocha
     validations:
       required: true
 
   - type: dropdown
     id: os
     attributes:
-      label: Operating system.
+      label: System
       options:
-        - Windows.
-        - MacOS.
-        - Other.
+        - Windows
+        - MacOS
+        - Other
     validations:
       required: true
-
-  - type: textarea
-    id: extra
-    attributes:
-      label: Anything else?
-      description: Display scaling, other theme settings you changed, links, or anything else that might help.
-    validations:
-      required: false
