@@ -1,0 +1,73 @@
+name: "✨ Feature"
+description: Suggest a new idea!
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Got an idea?
+        Tell us what would make **Catppuccin for FL Studio** better. Every suggestion is welcome!
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you start
+      options:
+        - label: I searched [existing issues](https://github.com/nomssc/catppuccin-flstudio/issues) and this hasn't been suggested yet.
+          required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+      description: Describe your idea in a few sentences.
+      placeholder: "e.g. A Latte flavor for people who prefer a light theme."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: What kind of request is it?
+      options:
+        - New flavor (Latte, Macchiato, Mocha).
+        - Color change or tweak.
+        - New interface area covered.
+        - Wallpaper / background.
+        - Documentation.
+        - Other.
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does it solve?
+      description: Why would this be useful? Tell us what you're trying to do.
+      placeholder: "e.g. I work in a bright room and the dark theme is tiring."
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you've considered.
+      description: Any workarounds or other approaches you've tried.
+    validations:
+      required: false
+
+  - type: textarea
+    id: mockup
+    attributes:
+      label: Mockups or references.
+      description: Drag and drop images or paste links that show what you have in mind.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Want to help?
+      options:
+        - label: I'd be happy to help test or work on this!

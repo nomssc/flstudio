@@ -1,54 +1,65 @@
 <h3 align="center">
 	<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/logos/exports/1544x1544_circle.png" width="100" alt="Logo"/><br/>
-	<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/misc/transparent.png" height="30" width="0px"/>
-	Catppuccin for <a href="https://github.com/catppuccin/template">App</a>
-	<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/misc/transparent.png" height="30" width="0px"/>
+</h3>
+
+<h3 align="center">
+	Catppuccin for <a href="https://www.image-line.com">FL Studio</a>
 </h3>
 
 <p align="center">
-	<a href="https://github.com/catppuccin/template/stargazers"><img src="https://img.shields.io/github/stars/catppuccin/template?colorA=363a4f&colorB=b7bdf8&style=for-the-badge"></a>
-	<a href="https://github.com/catppuccin/template/issues"><img src="https://img.shields.io/github/issues/catppuccin/template?colorA=363a4f&colorB=f5a97f&style=for-the-badge"></a>
-	<a href="https://github.com/catppuccin/template/contributors"><img src="https://img.shields.io/github/contributors/catppuccin/template?colorA=363a4f&colorB=a6da95&style=for-the-badge"></a>
+	<a href="https://github.com/nomssc/flstudio/stargazers"><img src="https://img.shields.io/github/stars/nomssc/flstudio?colorA=363a4f&colorB=b7bdf8&style=for-the-badge"></a>
+	<a href="https://github.com/nomssc/flstudio/issues"><img src="https://img.shields.io/github/issues/nomssc/flstudio?colorA=363a4f&colorB=f5a97f&style=for-the-badge"></a>
+	<a href="https://github.com/nomssc/flstudio/contributors"><img src="https://img.shields.io/github/contributors/nomssc/flstudio?colorA=363a4f&colorB=a6da95&style=for-the-badge"></a>
 </p>
+
+&nbsp;
 
 <p align="center">
-	<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/previews/preview.webp"/>
+	<img src="assets/banners/grid.webp"/>
 </p>
 
-## Previews
+&nbsp;
+
+### Showcase
 
 <details>
 <summary>🌻 Latte</summary>
-<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/previews/latte.webp"/>
+<img src="assets/previews/latte.webp"/>
 </details>
+
 <details>
 <summary>🪴 Frappé</summary>
-<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/previews/frappe.webp"/>
+<img src="assets/previews/frappe.webp"/>
 </details>
+
 <details>
 <summary>🌺 Macchiato</summary>
-<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/previews/macchiato.webp"/>
+<img src="assets/previews/macchiato.webp"/>
 </details>
+
 <details>
 <summary>🌿 Mocha</summary>
-<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/previews/mocha.webp"/>
+<img src="assets/previews/mocha.webp"/>
 </details>
 
-## Usage
+&nbsp;
 
-1. Download the flavor of your choice.
-2. Open the app and go to **Preferences** > **Appearance** > **Import theme**.
-3. Select the downloaded flavor file.
+### Installation
 
-<!-- The FAQ section is optional. Remove if needed.-->
-## 🙋 FAQ
+> [!IMPORTANT]<br>
+> Requires FL Studio 21 or later. `.flstheme` support is not available in earlier versions.
 
-- Q: **_"How can I do X?"_**\
-  A: ...
+1. Download the `.zip` archive with flavor of your choice from [Releases](https://github.com/nomssc/flstudio/releases).
+2. Unarchive.
+3. Move it to `Documents › Image-Line › FL Studio › Settings › Themes`.
+4. Open FL Studio and go to `Options › Theme Settings`.
+5. Pick the flavor you just added.
 
-## 💝 Thanks to
+&nbsp;
 
-- [Human](https://github.com/catppuccin)
+### Author
+
+- [nomssc](https://github.com/nomssc)
 
 &nbsp;
 
@@ -57,9 +68,9 @@
 </p>
 
 <p align="center">
-	Copyright &copy; 2021-present <a href="https://github.com/catppuccin" target="_blank">Catppuccin Org</a>
+	Copyright &copy; Since 2021 <a href="https://github.com/catppuccin" target="_blank">Catppuccin Org.</a>
 </p>
 
 <p align="center">
-	<a href="https://github.com/catppuccin/catppuccin/blob/main/LICENSE"><img src="https://img.shields.io/static/v1.svg?style=for-the-badge&label=License&message=MIT&logoColor=d9e0ee&colorA=363a4f&colorB=b7bdf8"/></a>
+	<a href="LICENSE"><img src="https://img.shields.io/static/v1.svg?style=for-the-badge&label=License&message=MIT&logoColor=d9e0ee&colorA=363a4f&colorB=b7bdf8"/></a>
 </p>
